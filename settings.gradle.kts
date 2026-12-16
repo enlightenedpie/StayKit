@@ -14,4 +14,3 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "StayKit"
-include(":stay-core")
